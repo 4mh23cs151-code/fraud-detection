@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv
+env/
+venv/
+ENV/
+
+# Data
+creditcard.csv
+*.joblib
+*.png
+
+# IDEs
+.vscode/
+.idea/
+.gemini/
+.agent/
+
+# OS
+Thumbs.db
+.DS_Store
